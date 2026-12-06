@@ -1,0 +1,8 @@
+"model","pairs","positive_prevalence","average_precision","roc_auc"
+"Target-activity-rate baseline",5579,0.2651,0.3748,0.6293
+"Morgan top-5 nearest neighbor",5579,0.2651,0.3987,0.6538
+"Additive logistic regression",5579,0.2651,0.3749,0.6329
+"Random forest",5579,0.2651,0.4027,0.6390
+"Histogram gradient boosting",5579,0.2651,0.3841,0.6217
+"Target-fingerprint interaction logistic",5579,0.2651,0.4475,0.6770
+

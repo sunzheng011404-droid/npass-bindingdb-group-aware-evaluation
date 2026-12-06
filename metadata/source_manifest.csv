@@ -1,0 +1,7 @@
+"database","version_or_snapshot","source_file","official_source_url","sha256","retrieval_date"
+"NPASS","3.0","NPASS3.0_activities.txt","https://bidd.group/NPASS/downloadFiles/NPASS3.0_activities.txt","2e1e01166b6571f0e77c8e1a1a2f4ee48c17fb8af92be024b30d207e27a289c2","not recorded; do not infer from local timestamp"
+"NPASS","3.0","NPASS3.0_target.txt","https://bidd.group/NPASS/downloadFiles/NPASS3.0_target.txt","e0c779601f8b0868779a888f2bfc9aafb76d7a1e527dbeec0031da7a52c88347","not recorded; do not infer from local timestamp"
+"NPASS","3.0","NPASS3.0_naturalproducts_structure.complete.txt","https://bidd.group/NPASS/downloadFiles/NPASS3.0_naturalproducts_structure.txt","5f2ca3c3fcd0386d65a31146122e4c8bf6dfcbea7a786ea01e6be764d69f65dc","not recorded; do not infer from local timestamp"
+"NPASS","3.0","NPASS3.0_species_info.txt","https://bidd.group/NPASS/downloadFiles/NPASS3.0_species_info.txt","d7d4d429e64de1268ba9d5c69f7d72fe16674731b04362b239f801b63d17d275","not recorded; do not infer from local timestamp"
+"NPASS","3.0","NPASS3.0_naturalproducts_species_pair.txt","https://bidd.group/NPASS/downloadFiles/NPASS3.0_naturalproducts_species_pair.txt","0c80055682df5e648941833876c03956cbb4fa3254d1ac6d5dd1f2896bd480cb","not recorded; do not infer from local timestamp"
+"BindingDB","2026-11","BindingDB_BindingDB_Articles_202611_tsv.zip","https://www.bindingdb.org/rwd/bind/chemsearch/marvin/Download.jsp","423609987c3589ca204d59380da7087fe7c67fe0e73b411347e0698ed5fbbdc8","not recorded; release page dated 2026-10-31"

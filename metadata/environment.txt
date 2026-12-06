@@ -1,0 +1,12 @@
+Analysis environment used for the reruns:
+Python 3.14.7
+NumPy 2.5.5
+SciPy 1.18.1
+scikit-learn 1.9.1
+RDKit 2026.09.2
+R 4.6.1
+ggplot2 4.0.3
+svglite 2.2.2
+ragg 1.5.2
+
+Note: these versions describe the verified analysis environment; portable installation/lock files are not yet prepared.

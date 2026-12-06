@@ -1,0 +1,4 @@
+"split","model","pairs","high_activity_pairs","positive_prevalence","average_precision","roc_auc","test_overlap_note"
+"Compound-grouped","Target–fingerprint interaction logistic",6517,2167,0.3325,0.7299,0.8243,"All folds held out compounds; publication sources may overlap"
+"PMID-grouped","Target–fingerprint interaction logistic",5579,1479,0.2651,0.4932,0.7186,"Cross-fold multi-PMID pair overlaps excluded"
+"Dual-cold","Target–fingerprint interaction logistic",5579,1479,0.2651,0.4475,0.6770,"Same pooled validation pairs as PMID-grouped; held-out compounds removed from training"

@@ -1,0 +1,7 @@
+"comparison","metric","median_difference","ci_lower","ci_upper","resampling_unit","resamples","unique_pairs","expanded_records","pmids","note"
+"Interaction minus target-activity-rate","Average precision",0.03555263,-0.00701181,0.08044840,"Compound and PMID, paper–pair expanded",2000,19256,19774,947,"Conditional on frozen predictions; interval includes zero"
+"Interaction minus Morgan top-5","Average precision",0.03263760,-0.00002369,0.06688630,"Compound and PMID, paper–pair expanded",2000,19256,19774,947,"Conditional on frozen predictions; interval crosses zero"
+"Interaction minus additive logistic","Average precision",0.03472444,0.01779746,0.05189886,"Compound and PMID, paper–pair expanded",2000,19256,19774,947,"Conditional on frozen predictions; interval above zero"
+"Interaction minus target-activity-rate","ROC-AUC",0.01590909,-0.03629617,0.07345038,"Compound and PMID, paper–pair expanded",2000,19256,19774,947,"Conditional on frozen predictions; interval includes zero"
+"Interaction minus Morgan top-5","ROC-AUC",0.00787163,-0.03373609,0.05365108,"Compound and PMID, paper–pair expanded",2000,19256,19774,947,"Conditional on frozen predictions; interval includes zero"
+"Interaction minus additive logistic","ROC-AUC",0.06351234,0.03910981,0.08822758,"Compound and PMID, paper–pair expanded",2000,19256,19774,947,"Conditional on frozen predictions; interval above zero"

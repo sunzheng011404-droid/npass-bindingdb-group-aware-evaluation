@@ -23,7 +23,7 @@ The aggregate values document and support inspection of the reported cohort-leve
 
 ## Deposit status
 
-The intended public repository is `https://github.com/sunzheng011404-droid/npass-bindingdb-group-aware-evaluation`. The repository has not yet been created, so no files have been uploaded publicly. A persistent DOI can be obtained after depositing a versioned release, for example through Zenodo-GitHub integration.
+The public repository is `https://github.com/sunzheng011404-droid/npass-bindingdb-group-aware-evaluation`. A persistent DOI can be obtained after depositing a versioned release, for example through Zenodo-GitHub integration.
 
 Input file URLs and SHA-256 values are recorded in `metadata/source_manifest.csv`; exact retrieval dates were not recorded contemporaneously. Use `Rscript figures/make_figures.R .` from the package root to regenerate figures from the included aggregate CSVs. This does not regenerate model predictions.
 
